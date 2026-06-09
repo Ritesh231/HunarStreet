@@ -35,7 +35,7 @@ const ClientsTestimonials = () => {
     };
 
     return (
-        <section className="w-full bg-[#041C3E] text-[#0A1A3A] py-16 px-4 sm:px-6 lg:px-8 relative overflow-hidden select-none">
+        <section className="w-full bg-[#041C3E] text-[#0A1A3A] py-16 px-4 sm:px-6 lg:px-8 relative overflow-hidden select-none font-jakarta">
             <div className='bg-white p-4 rounded-2xl border border-[#FAC207A8]'>
 
                 {/* Topography wavy line design simulation overlay */}
@@ -48,15 +48,15 @@ const ClientsTestimonials = () => {
             SECTION HEADER
             ========================================================= */}
                     <div className="relative inline-block mb-3">
-                        <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#0B1B3D] tracking-tight">
-                            What Clients <span className="text-[#FFBF00] relative inline-block">Says ?
+                        <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#0B1B3D] tracking-tight font-jakarta">
+                            What Clients <span className="text-[#FFBF00] relative inline-block font-messiri">Says ?
                                 {/* Curved yellow text highlight stroke strip */}
                                 <span className="absolute left-0 bottom-[-4px] w-full h-[3px] bg-[#FFBF00] rounded-full opacity-80" />
                             </span>
                         </h2>
                     </div>
 
-                    <p className="text-xs sm:text-sm text-slate-500 max-w-2xl mx-auto mb-16 font-medium leading-relaxed px-4">
+                    <p className="text-xs sm:text-sm text-slate-500 max-w-2xl mx-auto mb-16 font-medium leading-relaxed px-4 font-jakarta">
                         Real feedback from businesses that trusted us to build their outbound pipeline and generate qualified sales opportunities.
                     </p>
 

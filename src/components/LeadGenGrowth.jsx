@@ -2,7 +2,7 @@ import React from 'react';
 
 export default function GrowthNumbersSection() {
     return (
-        <section className="w-full bg-[#041C3E] text-white py-16 px-4 sm:px-6 lg:px-16 overflow-hidden ">
+        <section className="w-full bg-[#041C3E] text-white py-16 px-4 sm:px-6 lg:px-16 overflow-hidden font-jakarta">
             <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
 
                 {/* LEFT COLUMN: Grid Layout for Stats Cards */}
@@ -28,7 +28,7 @@ export default function GrowthNumbersSection() {
                             </div>
                         </div>
                         {/* Card Content Text */}
-                        <h3 className="text-xl sm:text-2xl font-bold leading-snug mt-6">
+                        <h3 className="text-xl sm:text-2xl font-bold leading-snug mt-6 font-jakarta">
                             Trusted by B2B teams who are serious about growth
                         </h3>
                     </div>
@@ -102,9 +102,9 @@ export default function GrowthNumbersSection() {
                 {/* RIGHT COLUMN: Section Typography Copy & Call-To-Action */}
                 <div className="lg:col-span-5 flex flex-col items-center lg:items-start text-center lg:text-left space-y-6">
 
-                    <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-extrabold tracking-tight text-white leading-[1.15]">
+                    <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-extrabold tracking-tight text-white leading-[1.15] font-jakarta">
                         Numbers that reflect <br />
-                        <span className="text-[#FAAF00] font-serif italic font-normal tracking-wide pl-1 relative inline-block mt-1">
+                        <span className="text-[#FAAF00] font-messiri font-normal tracking-wide pl-1 relative inline-block mt-1">
                             Real Growth
                             {/* Graphic Underline vector accent stroke loop */}
                             <svg className="absolute -bottom-2 left-0 w-full h-2 text-[#FAAF00]" viewBox="0 0 100 10" preserveAspectRatio="none">
@@ -113,11 +113,11 @@ export default function GrowthNumbersSection() {
                         </span>
                     </h2>
 
-                    <p className="text-slate-300 text-sm sm:text-base font-medium leading-relaxed max-w-md">
+                    <p className="text-slate-300 text-sm sm:text-base font-medium leading-relaxed max-w-md font-jakarta">
                         From targeted prospecting to booked meetings, our campaigns are built to deliver measurable business outcomes.
                     </p>
 
-                    <button className="bg-[#FAAF00] hover:bg-[#E09E00] text-[#0A1931] font-bold px-7 py-3 rounded-xl shadow-md hover:shadow-lg transition-all duration-200 text-xs sm:text-sm tracking-wide flex items-center justify-center gap-2 group">
+                    <button className="bg-[#FAAF00] hover:bg-[#E09E00] text-[#0A1931] font-bold px-7 py-3 rounded-xl shadow-md hover:shadow-lg transition-all duration-200 text-xs sm:text-sm tracking-wide flex items-center justify-center gap-2 group font-jakarta">
                         Get In Touch
                         <span className="transform group-hover:translate-x-1 transition-transform">→</span>
                     </button>

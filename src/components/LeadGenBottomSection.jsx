@@ -4,7 +4,7 @@ import { FaFacebookF, FaInstagram, FaLinkedinIn, FaXTwitter } from "react-icons/
 
 const OfficeAndFooter = () => {
     return (
-        <div className="w-full bg-[#031430] text-white relative overflow-hidden select-none">
+        <div className="w-full bg-[#031430] text-white relative overflow-hidden select-none font-jakarta">
 
             {/* Topography wavy line design simulation overlay */}
             <div className="absolute inset-0 opacity-[0.03] pointer-events-none bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:20px_20px] z-0" />
@@ -13,12 +13,12 @@ const OfficeAndFooter = () => {
             1. VIDEO CONTAINER SECTION ("A Walk Through Our Office")
             ========================================================= */}
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-24 text-center relative z-10">
-                <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight mb-3 text-white">
-                    A Walk Through Our <span className="text-[#FFBF00] relative inline-block">Office
+                <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight mb-3 text-white font-jakarta">
+                    A Walk Through Our <span className="text-[#FFBF00] relative inline-block font-messiri">Office
                         <img src="/Rectangle 123.png" alt="" className='w-full h-full object-cover' />
                     </span>
                 </h2>
-                <p className="text-xs sm:text-sm text-slate-400 max-w-xl mx-auto mb-12 font-medium">
+                <p className="text-xs sm:text-sm text-slate-400 max-w-xl mx-auto mb-12 font-medium font-jakarta">
                     Meet the people, culture, and collaborative environment that drive successful hiring outcomes every day.
                 </p>
 
@@ -45,14 +45,14 @@ const OfficeAndFooter = () => {
                 <div className="max-w-4xl mx-auto bg-[#FFC700] text-[#031430] rounded-[36px] p-8 sm:p-12 text-center shadow-[0_20px_50px_rgba(255,199,0,0.3)] relative overflow-hidden">
                     <div className="absolute inset-0 opacity-[0.06] bg-[radial-gradient(#031430_1.5px,transparent_1.5px)] [background-size:16px_16px] pointer-events-none" />
 
-                    <h3 className="text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight text-[#031430] mb-4">
-                        Let's Talk About Your <br className="sm:hidden" /> Pipeline?
+                    <h3 className="text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight text-[#031430] mb-4 font-jakarta">
+                        Let's Talk About Your <br className="sm:hidden" /> <span className="font-messiri">Pipeline?</span>
                     </h3>
-                    <p className="text-xs sm:text-sm font-semibold max-w-2xl mx-auto mb-8 leading-relaxed text-[#031430]/80">
+                    <p className="text-xs sm:text-sm font-semibold max-w-2xl mx-auto mb-8 leading-relaxed text-[#031430]/80 font-jakarta">
                         If you're looking for a consistent, reliable source of new business leads, we'd love to talk. Book a free 30-minute call. We'll look at your target market and discuss what a realistic campaign could look like for your business.
                     </p>
 
-                    <button className="bg-white hover:bg-slate-50 text-[#031430] font-black text-xs sm:text-sm px-6 py-3.5 rounded-xl shadow-md flex items-center space-x-2 mx-auto transition-all duration-200 active:scale-95 group">
+                    <button className="bg-white hover:bg-slate-50 text-[#031430] font-black text-xs sm:text-sm px-6 py-3.5 rounded-xl shadow-md flex items-center space-x-2 mx-auto transition-all duration-200 active:scale-95 group font-jakarta">
                         <span>Book Free Strategy Session</span>
                         <span className="transform group-hover:translate-x-0.5 transition-transform">→</span>
                     </button>
